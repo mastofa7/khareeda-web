@@ -1,0 +1,23 @@
+{
+  "name": "خريدة — محاسبة الترزي الحريمي",
+  "short_name": "خريدة",
+  "id": "./?source=pwa",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen"],
+  "background_color": "#FAF5F1",
+  "theme_color": "#9C4B5F",
+  "description": "مقاسات، أوردرات بمراحلها، عربون وأقساط، مصروفات وتقارير — لمحل ترزي حريمي.",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "prefer_related_applications": false,
+  "categories": ["business", "productivity", "finance"],
+  "icons": [
+    { "src": "10-Icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "11-Icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "12-Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "13-Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
