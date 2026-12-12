@@ -1,5 +1,5 @@
 // خريدة — Service Worker: التطبيق بيفتح من غير نت، والبيانات بتتزامن لما النت يرجع.
-const VERSION = 'khareeda-web-pages-0.9.13-voice2';
+const VERSION = 'khareeda-web-pages-0.9.13-voice3';
 const SHELL = [
   './',
   './index.html',
@@ -9,7 +9,7 @@ const SHELL = [
   './17-ui.js',
   './15-store.js',
   './16-sync.js',
-  './app-v2.js',
+  './app-v3.js',
   './boot-guard.js',
   './19-manifest.webmanifest',
   './18-logo-mark.png',
