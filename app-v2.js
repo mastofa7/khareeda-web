@@ -1144,7 +1144,7 @@
       window.__deferredPrompt = e;
     });
     if ('serviceWorker' in navigator) {
-      try { await navigator.serviceWorker.register('20-sw.js', { scope: './' }); } catch (e) {}
+      try { navigator.serviceWorker.register('20-sw.js', { scope: './' }).catch(() => {}); } catch (e) {}
     }
 
     KH.sync.onChange(() => {
