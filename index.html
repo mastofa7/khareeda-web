@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://khareeda-sync.khareeda-sync.workers.dev; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>خريدة</title>
+  <meta name="description" content="خريدة — محاسبة وإدارة محل ترزي حريمي: مقاسات، أوردرات، مدفوعات، مصروفات وتقارير.">
+  <meta name="theme-color" content="#9C4B5F">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="خريدة">
+  <link rel="apple-touch-icon" href="9-Apple-180.png">
+  <link rel="icon" type="image/png" href="4-favicon.png">
+  <link rel="manifest" href="19-manifest.webmanifest">
+  <link rel="stylesheet" href="3-app.css">
+</head>
+<body>
+  <div id="splash">
+    <img src="18-logo-mark.png" alt="">
+    <div class="name">خريدة</div>
+    <div class="sub">محاسبة الترزي الحريمي</div>
+    <div class="dots"><span></span><span></span><span></span></div>
+  </div>
+
+  <div id="app" hidden></div>
+
+  <div id="toast" class="toast" hidden></div>
+  <div id="sheet" class="sheet-wrap" hidden>
+    <div class="sheet-backdrop"></div>
+    <div class="sheet" role="dialog" aria-modal="true">
+      <div class="sheet-head">
+        <h2 id="sheet-title"></h2>
+        <button class="icon-btn" id="sheet-close" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="sheet-body" id="sheet-body"></div>
+    </div>
+  </div>
+
+  <script src="1-config.js"></script>
+  <script src="17-ui.js"></script>
+  <script src="15-store.js"></script>
+  <script src="16-sync.js"></script>
+  <script src="14-app.js"></script>
+</body>
+</html>
